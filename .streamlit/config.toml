@@ -1,0 +1,6 @@
+[theme]
+base="light"
+primaryColor="#A82E63"
+backgroundColor="#FFF7E8"
+textColor="#2E1A33"
+chartCategoricalColors=["#A82E63","#F28C28","#2F7D4A","#5B1F6E","#D9A400"]
