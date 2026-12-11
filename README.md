@@ -1,309 +1,488 @@
-# 🌾 MandiMind
+ <div align="center">
 
-### AI-Powered Agricultural Market Price Intelligence & Prediction System
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:14532D,50:16A34A,100:84CC16&height=220&section=header&text=MandiMind&fontSize=65&fontColor=ffffff&fontAlignY=38&desc=AI-Powered%20Agricultural%20Market%20Intelligence&descSize=17&descAlignY=58&animation=fadeIn" width="100%" />
 
-\<p align="center">
-&#x20; \<strong>Empowering Farmers with Data. Enabling Smarter Agricultural Decisions.\</strong>
-\</p>
+<img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=20&duration=3000&pause=900&color=16A34A&center=true&vCenter=true&width=750&lines=Empowering+Farmers+with+Intelligent+Insights+%F0%9F%8C%B1;Explore+Markets.+Analyse+Trends.+Predict+Prices.+%F0%9F%93%88;Technology+for+a+Smarter+Agricultural+Future+%F0%9F%9A%9C" alt="Animated introduction" />
 
-\<p align="center">
-&#x20; 🌱 Smart Agriculture \&nbsp; | \&nbsp; 🤖 Artificial Intelligence \&nbsp; | \&nbsp; 📊 Market Intelligence \&nbsp; | \&nbsp; 🚜 Farmer Empowerment
-\</p>
+<p>
+  <b>🌱 Turning Agricultural Data into Smarter Decisions</b>
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Domain-AgriTech-228B22?style=for-the-badge&logo=leaflet&logoColor=white" />
+  <img src="https://img.shields.io/badge/AI-Machine%20Learning-14532D?style=for-the-badge&logo=googlecolab&logoColor=white" />
+  <img src="https://img.shields.io/badge/Platform-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+  <img src="https://img.shields.io/badge/Status-Completed-16A34A?style=for-the-badge&logo=checkmarx&logoColor=white" />
+</p>
+
+<p>
+  <a href="#-overview">Overview</a> •
+  <a href="#-features">Features</a> •
+  <a href="#-architecture">Architecture</a> •
+  <a href="#-technology-stack">Tech Stack</a> •
+  <a href="#-installation">Installation</a>
+</p>
+
+</div>
 
 ---
 
-## 🌿 About the Project
+## 🌾 01 | Project Overview
 
-**MandiMind** is an AI-powered agricultural market intelligence platform designed to help farmers make informed selling decisions through accessible market information, historical price analysis, and machine learning-based price forecasting.
+<table>
+<tr>
+<td width="58%" valign="top">
 
-Agricultural commodity prices vary across states, districts, and mandis. Farmers often face difficulties finding reliable market information, comparing prices, and understanding market trends.
+### What is MandiMind?
 
-MandiMind addresses this challenge by bringing agricultural market data, interactive visualizations, predictive analytics, and an AI-powered assistant into one unified platform.
+**MandiMind** is an AI-powered agricultural market price intelligence and prediction platform developed to help farmers make informed decisions about where and when to sell their agricultural produce.
 
-The platform transforms raw mandi price records into meaningful insights that support smarter, data-driven agricultural decisions.
+Agricultural markets are dynamic. Commodity prices fluctuate across states, districts, and mandis. Accessing, comparing, and understanding this information can be difficult for farmers.
 
-## 🎯 Project Objectives
+MandiMind brings market price discovery, interactive analytics, machine learning-based forecasting, and AI-powered assistance together in one farmer-friendly platform.
 
-- Provide easy access to available agricultural market prices.
-- Help farmers compare commodity prices across different markets.
-- Analyse historical price movements and market trends.
-- Generate future price estimates using machine learning when sufficient historical data is available.
-- Offer an AI assistant for understanding market information.
-- Present complex agricultural data through a simple and farmer-friendly interface.
+**Our mission:** Bridge the gap between agricultural market data and intelligent farmer decision-making.
 
-## ✨ Key Features
+</td>
+<td width="42%" align="center" valign="middle">
 
-### 👨‍🌾 1. Farmer Profile & Authentication
+<img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=700&auto=format&fit=crop&q=85" width="100%" alt="Green agricultural fields" />
 
+<br/>
+
+<b>🌱 Smart Agriculture. Smarter Markets.</b>
+
+</td>
+</tr>
+</table>
+
+### 🎯 Our Objectives
+
+- 🌱 Make agricultural market information accessible.
+- 💹 Help farmers explore and compare mandi prices.
+- 📊 Convert historical records into meaningful insights.
+- 🔮 Explore future price estimates using machine learning.
+- 🤖 Simplify market information through an AI assistant.
+- 🚜 Support informed, data-driven selling decisions.
+
+---
+
+## ✨ 02 | Platform Features
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 👨‍🌾 Farmer Profile
 - Farmer registration and login.
 - Personalised farmer profile.
 - User-specific access to platform features.
 
-### 💹 2. Price Intelligence
+</td>
+<td width="50%" valign="top">
 
-- Search agricultural commodities by crop and location.
-- Explore available market prices across supported regions.
-- View minimum, maximum, and modal prices.
-- Identify the reporting date and market details.
-- Compare prices across available mandis.
+### 💹 Price Intelligence
+- Search by crop and location.
+- Minimum, maximum and modal prices.
+- Reporting date and market details.
+- Compare available mandis.
 
-### 📈 3. Market Trends & Analytics
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-- Interactive agricultural price visualizations.
-- Historical price analysis.
-- Commodity-wise market insights.
-- Market comparisons and trend exploration.
-- Data-driven understanding of price movements.
+### 📈 Market Trends
+- Interactive price charts.
+- Historical market analysis.
+- Commodity-wise insights.
+- Market comparison and trends.
 
-### 🔮 4. AI-Based Price Forecasting
+</td>
+<td width="50%" valign="top">
 
-- Machine learning-based commodity price forecasting.
-- Forecast horizons of:
-  - 3 Days
-  - 7 Days
-  - 30 Days
-  - 60 Days
-- Historical data-based feature engineering.
-- Model evaluation using appropriate regression metrics.
-- Forecast availability depends on sufficient historical observations.
+### 🔮 Price Forecasting
+- Machine learning-based estimates.
+- 3-day and 7-day horizons.
+- 30-day and 60-day horizons.
+- Model evaluation and forecast analysis.
 
-### 🤖 5. AI Agricultural Assistant
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-- Conversational interface for agricultural market queries.
-- Helps explain price information and market trends.
-- Provides insights based on available project data.
-- Optional Gemini API integration for AI-generated explanations.
+### 🤖 AI Agricultural Assistant
+- Conversational market queries.
+- Explanations of available price information.
+- Market trend interpretation.
+- Optional Gemini API integration.
 
-### 🏪 6. Mandi Finder & Market Information
+</td>
+<td width="50%" valign="top">
 
-- Explore available mandi and market information.
-- Support market discovery based on available location data.
-- Help farmers understand the markets represented in the dataset.
+### 🏪 Mandi Finder
+- Explore available mandi information.
+- Discover supported markets.
+- Location-based market exploration where data is available.
 
-### 🩺 7. Data Model Health
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
 
-- Monitor imported market records.
-- View dataset statistics.
-- Inspect data availability and quality.
-- Understand the latest reporting date and supported market coverage.
+### 🩺 Data & Model Health
+- Imported record statistics.
+- Dataset coverage information.
+- Data quality monitoring.
+- Latest reporting date and model availability.
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 🏗️ System Architecture
+## 🖼️ 03 | Application Preview
 
-```text
-        🌾 GOVERNMENT MANDI PRICE DATA
-                     |
-                     ▼
-          📂 CSV DATA COLLECTION
-                     |
-                     ▼
-          🧹 DATA PREPROCESSING
-       Validation | Cleaning | Deduplication
-                     |
-                     ▼
-             🗄️ SQLITE DATABASE
-                     |
-          ┌──────────┼──────────┐
-          ▼          ▼          ▼
-     💹 PRICE     📈 MARKET   🔮 ML PRICE
-   INTELLIGENCE    TRENDS     FORECASTING
-          |          |          |
-          └──────────┼──────────┘
-                     |
-                     ▼
-             🤖 AI ASSISTANT
-                     |
-                     ▼
-          👨‍🌾 FARMER DASHBOARD
-                     |
-                     ▼
-        SMARTER SELLING DECISIONS
+<div align="center">
+
+### Experience the MandiMind Interface
+
+</div>
+
+> 📸 **Add your actual application screenshots** to the `screenshots/` folder using the filenames below. These sections are ready for your real project images.
+
+<table>
+<tr>
+<td width="50%" align="center">
+
+**🏡 Farmer Dashboard**
+
+<img src="screenshots/dashboard.png" width="100%" alt="MandiMind Dashboard screenshot" />
+
+</td>
+<td width="50%" align="center">
+
+**💹 Price Intelligence**
+
+<img src="screenshots/price-intelligence.png" width="100%" alt="Price Intelligence screenshot" />
+
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+
+**📈 Market Trends**
+
+<img src="screenshots/market-trends.png" width="100%" alt="Market Trends screenshot" />
+
+</td>
+<td width="50%" align="center">
+
+**🔮 Price Forecast**
+
+<img src="screenshots/price-forecast.png" width="100%" alt="Price Forecast screenshot" />
+
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+
+**🤖 AI Assistant**
+
+<img src="screenshots/ai-assistant.png" width="100%" alt="AI Assistant screenshot" />
+
+</td>
+<td width="50%" align="center">
+
+**🩺 Data Model Health**
+
+<img src="screenshots/data-health.png" width="100%" alt="Data Model Health screenshot" />
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🏗️ 04 | System Architecture
+
+<div align="center">
+
+```mermaid
+flowchart TD
+    A["🌾 Government Mandi Price Dataset"] --> B["📂 CSV Data Collection"]
+    B --> C["🧹 Data Cleaning & Validation"]
+    C --> D["🗄️ SQLite Database"]
+
+    D --> E["💹 Price Intelligence"]
+    D --> F["📈 Market Trends"]
+    D --> G["🔮 ML Forecasting"]
+    D --> H["🏪 Mandi Finder"]
+
+    E --> I["👨‍🌾 Farmer Dashboard"]
+    F --> I
+    G --> I
+    H --> I
+
+    D --> J["🤖 AI Assistant"]
+    J --> I
+
+    I --> K["🌱 Smarter Selling Decisions"]
+
+    style A fill:#dcfce7,stroke:#15803d,color:#14532d
+    style D fill:#bbf7d0,stroke:#15803d,color:#14532d
+    style I fill:#166534,stroke:#14532d,color:#ffffff
+    style K fill:#14532d,stroke:#14532d,color:#ffffff
 ```
 
-## 🔄 Working Methodology
+</div>
 
-| Stage | Process             | Description                                                               |
-| ----- | ------------------- | ------------------------------------------------------------------------- |
-| 1     | Data Collection     | Obtain agricultural market price data from available government datasets. |
-| 2     | Preprocessing       | Clean, validate, and standardise collected records.                       |
-| 3     | Data Storage        | Store processed market records in SQLite.                                 |
-| 4     | Data Analysis       | Retrieve commodity prices and analyse market trends.                      |
-| 5     | Feature Engineering | Prepare historical and time-based features for forecasting.               |
-| 6     | Machine Learning    | Train and evaluate price prediction models.                               |
-| 7     | AI Integration      | Generate conversational explanations using available market insights.     |
-| 8     | Visualization       | Present results through interactive charts and dashboards.                |
+### 🔄 How the System Works
 
-## 🛠️ Technology Stack
+| Step | Stage | What Happens |
+|:---:|---|---|
+| 01 | 📥 Data Collection | Import available government mandi price datasets. |
+| 02 | 🧹 Preprocessing | Validate, clean and standardise records. |
+| 03 | 🗄️ Database | Store processed data in SQLite. |
+| 04 | 🔍 Retrieval | Retrieve prices based on crop and location. |
+| 05 | 📊 Analytics | Analyse and visualise market information. |
+| 06 | 🧠 ML Processing | Prepare historical features and train forecasting models. |
+| 07 | 🤖 AI Integration | Explain available market insights conversationally. |
+| 08 | 🚜 Farmer Interface | Present information through an interactive dashboard. |
 
-| Technology   | Purpose                               |
-| ------------ | ------------------------------------- |
-| Python       | Core programming language             |
-| Streamlit    | Interactive web application           |
-| Pandas       | Data manipulation and preprocessing   |
-| NumPy        | Numerical operations                  |
-| SQLite       | Database management                   |
-| Scikit-learn | Machine learning and forecasting      |
-| Plotly       | Interactive charts and visualizations |
-| Gemini API   | Optional AI assistant integration     |
-| HTML & CSS   | Interface styling and customization   |
+---
 
-## 🧠 Machine Learning Approach
+## 🛠️ 05 | Technology Stack
 
-MandiMind uses historical agricultural market observations to support price forecasting.
+<div align="center">
 
-The forecasting workflow includes:
+### Built with these technologies
 
-1. Selecting the relevant commodity and market data.
-2. Preparing chronological historical observations.
-3. Creating lag-based, rolling, and calendar-related features where appropriate.
-4. Training regression models.
-5. Evaluating predictions using metrics such as:
-   - Mean Absolute Error (MAE)
-   - Root Mean Squared Error (RMSE)
-6. Generating future estimates for supported forecast horizons.
+<img src="https://skillicons.dev/icons?i=python,sqlite,html,css&theme=light" alt="Core technology icons" />
 
-**Important:** Forecasts are data-dependent. Reliable historical observations are required for meaningful model training and evaluation. The system should not present unsupported predictions when the available data is insufficient.
+<br/>
 
-## 📊 Data Source & Coverage
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+<img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" />
+<img src="https://img.shields.io/badge/Gemini_API-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" />
 
-The project is designed to work with agricultural mandi price datasets, including government-published market records.
+</div>
 
-**Primary data source:**
+| Technology | Application in MandiMind |
+|---|---|
+| Python | Core application logic |
+| Streamlit | Web application and dashboard |
+| Pandas | Data cleaning and manipulation |
+| NumPy | Numerical computations |
+| SQLite | Structured data storage |
+| Scikit-learn | Machine learning and forecasting |
+| Plotly | Interactive data visualisation |
+| Gemini API | Optional AI assistant integration |
+| HTML & CSS | Custom interface styling |
 
-- [Open Government Data Platform India](https://www.data.gov.in/)
+---
+
+## 🧠 06 | Machine Learning & Forecasting
+
+MandiMind uses historical market price observations to support commodity price forecasting.
+
+### Forecasting Pipeline
+
+```text
+Historical Mandi Data
+        ↓
+Data Selection & Validation
+        ↓
+Chronological Sorting
+        ↓
+Feature Engineering
+        ↓
+Model Training
+        ↓
+Model Evaluation
+        ↓
+Future Price Estimation
+```
+
+### Forecast Horizons
+
+| Forecast | Period |
+|---|---|
+| Short-term | 3 Days |
+| Weekly | 7 Days |
+| Monthly | 30 Days |
+| Long-term | 60 Days |
+
+### Model Evaluation
+
+The project uses appropriate regression evaluation metrics:
+
+- **MAE:** Mean Absolute Error.
+- **RMSE:** Root Mean Squared Error.
+
+Forecast reliability depends on the quantity and quality of historical observations. The application should indicate when there is insufficient data instead of presenting unsupported predictions.
+
+---
+
+## 📊 07 | Agricultural Data Source
+
+**Primary Source:** [Open Government Data Platform India](https://www.data.gov.in/)
 
 **Dataset:** Current Daily Price of Various Commodities from Various Markets (Mandi).
 
-The available dataset includes fields such as:
+### Dataset Parameters
 
-- State
-- District
-- Market
-- Commodity
-- Variety
-- Grade
-- Arrival Date
-- Minimum Price
-- Maximum Price
-- Modal Price
+| Field | Description |
+|---|---|
+| State | State of the reporting market |
+| District | District name |
+| Market | Mandi / market name |
+| Commodity | Agricultural commodity |
+| Variety | Commodity variety |
+| Grade | Commodity grade |
+| Arrival Date | Date of market arrival |
+| Minimum Price | Recorded minimum price |
+| Maximum Price | Recorded maximum price |
+| Modal Price | Recorded modal price |
 
-The geographical and commodity coverage depends on the imported dataset. New datasets can be added to expand available coverage.
+**Data transparency matters:** The displayed prices reflect imported dataset records and are not necessarily live market prices. Geographic coverage depends on the available dataset. Verify the price unit before using it for financial calculations.
 
-> **Data transparency:** Displayed prices represent the latest records imported into the application, not necessarily live market prices. Price units should be verified against the source dataset before using them for financial calculations.
+---
 
-## 🖥️ Application Modules
+## ⚙️ 08 | Installation & Setup
 
-| Module             | Main Function                              |
-| ------------------ | ------------------------------------------ |
-| Farmer Profile     | Registration, login and farmer information |
-| Price Intelligence | Commodity price lookup                     |
-| Price Forecast     | Machine learning-based price estimates     |
-| Market Trends      | Historical analysis and visualizations     |
-| Mandi Finder       | Market discovery                           |
-| AI Assistant       | Conversational market insights             |
-| Data Model Health  | Dataset and model monitoring               |
+### Prerequisites
 
-## 🚀 Installation & Setup
+- Python installed.
+- Git installed.
+- VS Code or another Python IDE.
+- Internet connection for installing dependencies and optional AI integration.
 
-Follow these steps to run MandiMind locally.
-
-### 1. Clone the Repository
+### Step 1 — Clone the Repository
 
 ```bash
 git clone https://github.com/YOUR-USERNAME/MandiMind-KrushiAI.git
 ```
 
-### 2. Navigate to the Project Folder
+### Step 2 — Enter the Project Directory
 
 ```bash
 cd MandiMind-KrushiAI
 ```
 
-### 3. Create a Virtual Environment
+### Step 3 — Create Virtual Environment
 
 ```bash
 python -m venv .venv
 ```
 
-Activate it on Windows:
+### Step 4 — Activate Environment (Windows)
 
 ```powershell
 .venv\Scripts\Activate.ps1
 ```
 
-### 4. Install Dependencies
+### Step 5 — Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 5. Configure Environment Variables
+### Step 6 — Configure Optional Gemini API
 
-If Gemini integration is enabled, create a `.env` file in the project root:
+Create a `.env` file in the project root:
 
 ```env
 GEMINI_API_KEY=your_api_key_here
 ```
 
-Never upload your actual API key or private credentials to GitHub.
+Never publish your real API key, credentials, or private farmer information.
 
-### 6. Run the Application
+### Step 7 — Launch MandiMind
 
 ```bash
 streamlit run app.py
 ```
 
-Open the local URL displayed in your terminal.
-
-> Make sure the project data files and database are available in their expected locations before starting the application.
-
-## 🌱 Advantages of MandiMind
-
-- **Farmer-Centric:** Designed to make market information easier to understand.
-- **Data-Driven:** Uses structured agricultural market records.
-- **Market Comparison:** Helps explore prices across available markets.
-- **Predictive Insights:** Supports machine learning-based price estimation.
-- **Interactive Analytics:** Presents information through visual dashboards.
-- **AI Assistance:** Makes market insights easier to interpret.
-- **Expandable:** Can incorporate additional states, markets, crops, and datasets.
-
-## 🔮 Future Enhancements
-
-- Real-time mandi price integration through verified APIs.
-- More comprehensive historical agricultural datasets.
-- Improved forecasting models and model comparison.
-- Multilingual interface for regional farmers.
-- Voice-based AI assistant.
-- Mobile-friendly farmer application.
-- GPS-enabled nearby mandi discovery.
-- Weather and crop-demand intelligence.
-- Notifications for important market price changes.
-
-## 🎓 Project Information
-
-**Project Name:** MandiMind
-
-**Parent Project:** KrushiAI – Intelligent Farming Platform: From Crop Selection to Market Profit
-
-**Project Domain:** Artificial Intelligence | Machine Learning | Agricultural Technology | Data Analytics
-
-**Project Type:** Academic / Final-Year Engineering Project
-
-**Developed by:** Sakshi Ramdas Zurale & Project Team
-
-**Institution:** Sanjivani College of Engineering, Kopargaon
-
-## 💚 Our Vision
-
-We believe that farmers deserve access to meaningful information, intelligent technology, and better opportunities.
-
-MandiMind aims to bridge the gap between agricultural market data and farmer decision-making by transforming information into actionable intelligence.
-
-\<p align="center">
-&#x20; \<strong>🌾 MandiMind — Know the Market. Understand the Trends. Make Smarter Decisions.\</strong>
-\</p>
+Open the local URL displayed in the terminal.
 
 ---
 
-\<p align="center">   Made with 💚 for Indian Agriculture 🇮🇳 \</p>
+## 🌍 09 | Real-World Impact
+
+<div align="center">
+
+| 🌱 Farmer Benefit | 💡 Value |
+|---|---|
+| Market Awareness | Understand available mandi prices |
+| Price Comparison | Explore differences across markets |
+| Trend Analysis | Understand historical movements |
+| Predictive Insights | Explore data-supported price estimates |
+| AI Assistance | Interpret market information more easily |
+| Informed Decisions | Support smarter selling strategies |
+
+</div>
+
+### Why MandiMind?
+
+- 🌾 **Agriculture First:** Built around farmer-oriented market intelligence.
+- 📊 **Data-Driven:** Converts structured records into useful insights.
+- 🤖 **AI-Enabled:** Combines machine learning and conversational AI.
+- 📈 **Interactive:** Presents information through charts and dashboards.
+- 🌍 **Expandable:** Designed to incorporate additional locations and datasets.
+
+---
+
+## 🚀 10 | Future Scope
+
+- 🌐 Verified real-time mandi price API integration.
+- 🗣️ Regional language and voice-based assistance.
+- 📱 Dedicated mobile application.
+- 📍 GPS-enabled nearby mandi discovery.
+- 🌦️ Weather-based agricultural intelligence.
+- 🔔 Price alerts and notifications.
+- 🧠 Enhanced forecasting with larger historical datasets.
+- 🌾 Integration with additional agricultural information sources.
+
+---
+
+## 🎓 11 | Project Information
+
+| Detail | Information |
+|---|---|
+| Project | MandiMind |
+| Parent Platform | KrushiAI – Intelligent Farming Platform |
+| Domain | AI, ML, AgriTech & Data Analytics |
+| Application Type | Web-Based Agricultural Intelligence Platform |
+| Institution | Sanjivani College of Engineering, Kopargaon |
+| Academic Year | 2026–2027 |
+| Developed By | Sakshi Ramdas Zurale & Project Team |
+
+---
+
+## 💚 Our Vision
+
+<div align="center">
+
+<img src="https://images.unsplash.com/photo-1499529112087-3cb3b73cec95?w=900&auto=format&fit=crop&q=85" width="85%" alt="Golden agricultural field" />
+
+### 🌾 Technology Should Reach Every Farmer.
+
+We believe that intelligent technology can make agricultural information more accessible, understandable, and useful.
+
+MandiMind aims to transform market data into meaningful agricultural intelligence — helping farmers explore opportunities and make informed decisions.
+
+**Know the Market. Understand the Trends. Make Smarter Decisions.**
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:14532D,50:16A34A,100:84CC16&height=120&section=footer" width="100%" />
+
+**Made with 💚 for Indian Agriculture 🇮🇳**
+
+</div>
