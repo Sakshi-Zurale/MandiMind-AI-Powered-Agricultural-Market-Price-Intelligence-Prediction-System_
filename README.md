@@ -143,68 +143,7 @@ MandiMind brings market price discovery, interactive analytics, machine learning
 
 ---
 
-## 🖼️ 03 | Application Preview
-
-<div align="center">
-
-### Experience the MandiMind Interface
-
-</div>
-
-> 📸 **Add your actual application screenshots** to the `screenshots/` folder using the filenames below. These sections are ready for your real project images.
-
-<table>
-<tr>
-<td width="50%" align="center">
-
-**🏡 Farmer Dashboard**
-
-<img src="screenshots/dashboard.png" width="100%" alt="MandiMind Dashboard screenshot" />
-
-</td>
-<td width="50%" align="center">
-
-**💹 Price Intelligence**
-
-<img src="screenshots/price-intelligence.png" width="100%" alt="Price Intelligence screenshot" />
-
-</td>
-</tr>
-<tr>
-<td width="50%" align="center">
-
-**📈 Market Trends**
-
-<img src="screenshots/market-trends.png" width="100%" alt="Market Trends screenshot" />
-
-</td>
-<td width="50%" align="center">
-
-**🔮 Price Forecast**
-
-<img src="screenshots/price-forecast.png" width="100%" alt="Price Forecast screenshot" />
-
-</td>
-</tr>
-<tr>
-<td width="50%" align="center">
-
-**🤖 AI Assistant**
-
-<img src="screenshots/ai-assistant.png" width="100%" alt="AI Assistant screenshot" />
-
-</td>
-<td width="50%" align="center">
-
-**🩺 Data Model Health**
-
-<img src="screenshots/data-health.png" width="100%" alt="Data Model Health screenshot" />
-
-</td>
-</tr>
-</table>
-
----
+ 
 
 ## 🏗️ 04 | System Architecture
 
